@@ -177,3 +177,6 @@ main:focus{outline:none}
 :focus-visible{outline:3px solid var(--rose-deep);outline-offset:2px}
 footer :focus-visible,.btn:focus-visible{outline-color:var(--blush)}
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{transition:none !important;animation:none !important;scroll-behavior:auto !important}}
+
+/* readability: links on the blush box */
+.callout a{color:var(--rose-deep)}
