@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {
@@ -108,9 +108,9 @@
 <a href="weddings" class="btn ghost">See What We Do</a>
 </div>
 <div class="hero-photos">
-<img src="images/white-and-pink-rose-bride-bouquet.jpg" alt="White and pink rose bridal bouquet" width="720" height="960" fetchpriority="high">
-<img src="images/white-hydrangea-burgundy-rose-ceremony-ring.jpg" alt="Ceremony floral ring of white hydrangea and burgundy roses" width="720" height="960">
-<img src="images/purple-rose-scabiosa-white-bridesmaid-bouquets.jpg" alt="Bridesmaid bouquets of purple roses, scabiosa, and white roses" width="720" height="960">
+<img src="images/white-and-pink-rose-bride-bouquet.jpg" srcset="images/small/white-and-pink-rose-bride-bouquet.jpg 480w, images/white-and-pink-rose-bride-bouquet.jpg 720w" sizes="(max-width:760px) 33vw, 260px" alt="White and pink rose bridal bouquet" width="720" height="960" fetchpriority="high">
+<img src="images/white-hydrangea-burgundy-rose-ceremony-ring.jpg" srcset="images/small/white-hydrangea-burgundy-rose-ceremony-ring.jpg 480w, images/white-hydrangea-burgundy-rose-ceremony-ring.jpg 720w" sizes="(max-width:760px) 33vw, 260px" alt="Ceremony floral ring of white hydrangea and burgundy roses" width="720" height="960">
+<img src="images/purple-rose-scabiosa-white-bridesmaid-bouquets.jpg" srcset="images/small/purple-rose-scabiosa-white-bridesmaid-bouquets.jpg 480w, images/purple-rose-scabiosa-white-bridesmaid-bouquets.jpg 720w" sizes="(max-width:760px) 33vw, 260px" alt="Bridesmaid bouquets of purple roses, scabiosa, and white roses" width="720" height="960">
 </div>
 </div>
 </section>
@@ -123,24 +123,18 @@
 <p>Three ways we work with couples and clients across Central Pennsylvania.</p>
 </div>
 <div class="grid">
-<div class="card">
-<div class="ornament"></div>
+<a class="card card-link" href="weddings"><img class="card-thumb" src="images/small/pink-rose-queen-annes-lace-bouquet.jpg" alt="A bridal bouquet of pink roses and Queen Anne&#39;s lace" width="480" height="640" loading="lazy" decoding="async">
 <h3>Custom Wedding Florals</h3>
 <p>Bridal and bridesmaid bouquets, boutonnieres, ceremony arches, reception centerpieces, cake flowers, garlands, and every finishing touch. Designed from scratch around your colors, venue, and budget.</p>
-<a class="more" href="weddings">Wedding flowers &rarr;</a>
-</div>
-<div class="card">
-<div class="ornament"></div>
+</a>
+<a class="card card-link" href="events"><img class="card-thumb" src="images/small/white-lily-lime-centerpiece.jpg" alt="An event centerpiece of white lilies with lime slices in the vase" width="480" height="720" loading="lazy" decoding="async">
 <h3>Event Arrangements</h3>
 <p>Bridal and baby showers, anniversaries, milestone birthdays, corporate gatherings, holidays, celebrations of life, and just-because flowers. Same custom approach, scaled to whatever you're celebrating.</p>
-<a class="more" href="events">Event florals &rarr;</a>
-</div>
-<div class="card">
-<div class="ornament"></div>
+</a>
+<a class="card card-link" href="diy-wedding-flowers"><img class="card-thumb" src="images/small/white-and-pink-rose-centerpiece-in-middletown.jpg" alt="A tall pink and white rose centerpiece at a reception" width="480" height="640" loading="lazy" decoding="async">
 <h3>DIY Wedding Flowers</h3>
 <p>Wedding-quality bulk flowers by the bunch, sourced fresh and ready to arrange. Same blooms we use in our custom work, for less than full-service pricing. Perfect for hands-on couples and budget-conscious weddings.</p>
-<a class="more" href="diy-wedding-flowers">DIY blooms &rarr;</a>
-</div>
+</a>
 </div>
 </div>
 </section>

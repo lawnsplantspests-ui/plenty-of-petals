@@ -180,3 +180,27 @@ footer :focus-visible,.btn:focus-visible{outline-color:var(--blush)}
 
 /* readability: links on the blush box */
 .callout a{color:var(--rose-deep)}
+
+/* Whole card is the link, with a photo across the top (same as the LPP and Apiary sites) */
+a.card-link{display:block;color:inherit;text-decoration:none}
+a.card-link:hover{text-decoration:none;border-color:var(--blush)}
+a.card-link:hover h3{color:var(--rose-deep)}
+a.card-link:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.card .card-thumb{display:block;width:calc(100% + 64px);max-width:none;margin:-32px -32px 22px;aspect-ratio:4/3;height:auto;object-fit:cover;border-radius:6px 6px 0 0}
+/* A card left alone on the last row of a 3-across grid sits in the middle */
+.grid{container-type:inline-size}
+
+/* Menu: keep the links and the Call button on one row */
+@media(min-width:1201px){.navlinks{flex-wrap:nowrap}.navlinks a{white-space:nowrap}.brand{flex:none}}
+.navlinks{gap:2px}
+.navlinks a{padding:8px 10px}
+.nav{gap:20px}
+
+/* Tablets and small laptops: the menu folds into the menu button (the full row needs about 1190px) */
+@media (max-width:1200px){
+  .menutoggle{display:block}
+  .navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:var(--paper);flex-direction:column;padding:18px 28px 22px;gap:4px;box-shadow:0 12px 32px rgba(58,42,44,.15);border-bottom:1px solid var(--line);z-index:40}
+  .navlinks.open{display:flex}
+  .navlinks a{font-size:1rem;padding:12px 14px}
+  .navlinks a.callbtn{margin-top:10px;text-align:center}
+}

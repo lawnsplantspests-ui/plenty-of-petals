@@ -1,6 +1,12 @@
 # Force the www hostname to the apex (non-www) so Google sees one canonical site.
 https://www.plentyofpetalspa.com/* https://plentyofpetalspa.com/:splat 301
 
+# Old page addresses still getting visits (Dec 2026 audit)
+/services.html /weddings 301
+/services /weddings 301
+/tips.html /articles 301
+/tips /articles 301
+
 # Old image file names (renamed to clean, lowercase names)
 /images/Orange%20Rose%20red%20rose%20greenery%20church%20arrangement%20in%20Harrisburg.jpeg /images/orange-rose-red-rose-greenery-church-arrangement-in-harrisburg.jpg 301
 /images/Peach%20rose%20red%20mum%20bouquet.jpeg /images/peach-rose-red-mum-bouquet.jpg 301
