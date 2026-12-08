@@ -6,16 +6,18 @@ Lawns Plants & Pests LLC.
 
 ## Stack
 
-Plain static HTML/CSS, no build step. Deploys as a Cloudflare Worker
-with static assets pointed at `./public`. Mirrors the LPP and Apiary
-setups; push to `main` auto-redeploys.
+Plain static HTML/CSS, no build step. Hosted as a Cloudflare **Pages**
+project (`plenty-of-petals`) connected to this GitHub repo, serving `./public`.
+Unlike the LPP and Apiary sites (Cloudflare Workers), there is no
+`npx wrangler deploy` step: push to `main` and Pages redeploys on its own.
+`functions/_middleware.js` is a Pages Function (visit pings to Elyse).
 
 ## Layout
 
 - `public/` — served files (HTML, CSS, images, robots, sitemap)
 - `public/articles/` — wedding-flower planning articles
 - `public/images/` — photos (add later)
-- `wrangler.jsonc` — `name: "petals"` → matches `petals.lawnsplantspests.workers.dev`
+- `functions/` — Pages Functions (`_middleware.js`)
 
 ## Local preview
 
@@ -23,7 +25,8 @@ Open `public/index.html` in a browser. No build needed.
 
 ## Deploy
 
-Push to `main` on the configured GitHub repo. Cloudflare picks it up.
+Push to `main` on GitHub. Cloudflare Pages builds and publishes it, usually within
+a minute. Do not run `npx wrangler deploy` here: this is not a Worker.
 
 ## Menu and footer
 
